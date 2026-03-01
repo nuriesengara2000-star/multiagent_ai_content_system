@@ -1,0 +1,4 @@
+Topic: Влияние качества сна на здоровье человека
+Timestamp: 20260227_000307
+Elapsed: 144.0s
+Model provider: openai

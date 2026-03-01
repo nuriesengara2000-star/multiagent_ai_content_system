@@ -1,0 +1,7 @@
+crewai==0.80.0
+crewai-tools==0.17.0
+python-dotenv==1.0.1
+openai==1.57.0
+langchain-openai==0.2.14
+langchain-ollama==0.2.1
+streamlit==1.40.2
